@@ -1,0 +1,9 @@
+Add your 13 photos here as photo-01.jpg through photo-13.jpg.
+
+Later, add your two video files here using these exact names:
+- video-01.mp4
+- video-02.mp4
+
+The two video frames are already included in the gallery. They will show a placeholder until the matching MP4 files are added.
+
+Add your licensed/owned music file as song.mp3.

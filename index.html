@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#260d1b">
+  <title>A little surprise for you ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="midnightGate" class="midnight-gate">
+    <div class="gate-content">
+      <div class="gate-heart">♡</div>
+      <p class="gate-subtitle">A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+      <h1>Something beautiful<br>is waiting for you...</h1>
+      <p class="gate-message">Our little moment begins in</p>
+
+      <div id="countdown" class="gate-countdown">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Minutes</small></div>
+        <div><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+
+      <p class="gate-footer">Until then, keep a little space for me in your heart. ♡</p>
+    </div>
+  </div>
+
+  <!-- ROMANTIC MOONLIT GARDEN BACKGROUND -->
+  <div class="garden-background" aria-hidden="true">
+
+    <div class="garden-moon"></div>
+    <div class="garden-stars">
+      <span>✦</span><span>✧</span><span>⋆</span>
+      <span>✦</span><span>✧</span><span>⋆</span>
+      <span>✧</span><span>✦</span><span>⋆</span>
+    </div>
+
+    <div class="garden-fireflies">
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+      <i></i><i></i><i></i><i></i>
+    </div>
+
+    <!-- TREE AND COUPLE SCENE -->
+    <svg class="love-garden-scene"
+         viewBox="0 0 800 560"
+         xmlns="http://www.w3.org/2000/svg">
+
+      <defs>
+        <linearGradient id="treeTrunk" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#180b20"/>
+          <stop offset=".5" stop-color="#382039"/>
+          <stop offset="1" stop-color="#120918"/>
+        </linearGradient>
+
+        <radialGradient id="treeGlow">
+          <stop offset="0" stop-color="#e6a5c5" stop-opacity=".25"/>
+          <stop offset="1" stop-color="#e6a5c5" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+
+      <!-- Soft light behind the tree -->
+      <ellipse cx="565" cy="250" rx="230" ry="240"
+               fill="url(#treeGlow)"/>
+
+      <!-- Tree trunk and roots -->
+      <g class="tree-trunk" fill="url(#treeTrunk)">
+        <path d="M540 480
+          C525 405 525 340 535 270
+          C540 205 525 155 500 95
+          C530 125 560 175 560 225
+          C580 170 605 130 640 105
+          C610 165 590 220 590 275
+          C610 350 615 420 620 480 Z"/>
+
+        <path d="M550 470 Q500 490 455 520 Q510 505 555 490 Z"/>
+        <path d="M595 470 Q640 495 690 515 Q635 500 590 490 Z"/>
+        <path d="M555 470 Q540 500 525 530 Q570 505 575 480 Z"/>
+      </g>
+
+      <!-- Branches -->
+      <g class="tree-branches" fill="none"
+         stroke="#211127" stroke-width="15"
+         stroke-linecap="round">
+        <path d="M555 300 Q470 235 410 175 Q375 135 350 100"/>
+        <path d="M570 280 Q650 210 700 145"/>
+        <path d="M545 230 Q485 150 480 85"/>
+        <path d="M590 320 Q680 280 735 235"/>
+        <path d="M550 195 Q530 130 535 65"/>
+        <path d="M520 245 Q440 205 395 205"/>
+      </g>
+
+      <!-- Moving foliage -->
+      <g class="tree-foliage">
+        <g fill="#351b39">
+          <circle cx="390" cy="105" r="75"/>
+          <circle cx="460" cy="85" r="82"/>
+          <circle cx="530" cy="75" r="88"/>
+          <circle cx="610" cy="100" r="100"/>
+          <circle cx="690" cy="145" r="85"/>
+          <circle cx="730" cy="220" r="80"/>
+          <circle cx="660" cy="240" r="100"/>
+          <circle cx="565" cy="205" r="100"/>
+          <circle cx="475" cy="190" r="80"/>
+          <circle cx="400" cy="195" r="60"/>
+        </g>
+
+        <!-- Individual leaf clusters -->
+        <g fill="#66304e" opacity=".9">
+          <circle cx="390" cy="95" r="30"/>
+          <circle cx="450" cy="65" r="35"/>
+          <circle cx="520" cy="45" r="30"/>
+          <circle cx="590" cy="80" r="38"/>
+          <circle cx="670" cy="130" r="35"/>
+          <circle cx="700" cy="205" r="34"/>
+          <circle cx="630" cy="220" r="38"/>
+          <circle cx="540" cy="175" r="35"/>
+          <circle cx="460" cy="165" r="30"/>
+        </g>
+
+        <g fill="#a34d75" opacity=".65">
+          <circle cx="425" cy="125" r="12"/>
+          <circle cx="485" cy="85" r="10"/>
+          <circle cx="550" cy="115" r="13"/>
+          <circle cx="625" cy="145" r="11"/>
+          <circle cx="680" cy="185" r="12"/>
+          <circle cx="590" cy="205" r="11"/>
+          <circle cx="485" cy="205" r="10"/>
+        </g>
+      </g>
+
+      <!-- Ground -->
+      <path d="M0 490 Q180 465 350 490 T800 480 L800 560 L0 560Z"
+            fill="#160b1d" opacity=".85"/>
+
+      <!-- ROMANTIC COUPLE: STANDING AND HOLDING HANDS -->
+
+      <!-- Ground shadow: makes both figures feel connected to the land -->
+      <ellipse cx="383" cy="492" rx="100" ry="10"
+               fill="#08060c" opacity=".65"/>
+
+      <!-- Small grass around their feet -->
+      <g fill="#25142b" opacity=".95">
+        <path d="M290 493 Q285 480 280 477 Q290 484 293 493Z"/>
+        <path d="M300 493 Q305 480 310 476 Q305 488 305 493Z"/>
+        <path d="M470 493 Q465 480 460 477 Q470 486 470 493Z"/>
+        <path d="M480 493 Q490 480 495 480 Q487 489 485 493Z"/>
+      </g>
+
+      <!-- Couple silhouette -->
+      <g class="garden-couple">
+
+        <!-- MAN -->
+        <g class="garden-man" fill="#09070e">
+
+          <!-- Neck -->
+          <path d="M322 345 L322 366 L342 367 L342 345Z"/>
+
+          <!-- Head, facing right -->
+          <path d="
+            M310 319
+            Q311 298 332 297
+            Q352 300 354 319
+            L353 332
+            Q359 339 352 343
+            Q348 346 347 351
+            Q330 359 316 347
+            Q309 338 310 319Z"/>
+
+          <!-- Hair -->
+          <path d="
+            M310 325
+            Q300 300 319 288
+            Q345 278 358 301
+            Q362 310 355 324
+            Q349 312 344 306
+            Q328 311 310 325Z"/>
+
+          <!-- Body / shirt -->
+          <path d="
+            M315 363
+            Q331 354 347 363
+            Q360 369 363 390
+            L370 433
+            L305 433
+            L310 387
+            Q308 370 315 363Z"/>
+
+          <!-- Left leg -->
+          <path d="
+            M310 426
+            L340 426
+            L337 480
+            L334 487
+            L315 487
+            L312 479Z"/>
+
+          <!-- Right leg -->
+          <path d="
+            M341 426
+            L365 426
+            L372 477
+            L380 487
+            L357 489
+            L348 480Z"/>
+
+          <!-- Shoes -->
+          <path d="M315 480 Q324 483 334 480 L340 490
+                   Q339 495 310 495 Q306 491 315 480Z"/>
+          <path d="M357 480 Q366 482 373 477 L386 490
+                   Q388 495 357 495 Q352 491 357 480Z"/>
+
+          <!-- Arm reaching towards her -->
+          <path d="
+            M351 370
+            Q365 376 373 390
+            L387 401
+            Q390 407 384 411
+            Q379 414 373 408
+            L356 395
+            Q347 387 344 379Z"/>
+
+        </g>
+
+        <!-- WOMAN -->
+        <g class="garden-woman" fill="#08060d">
+
+          <!-- Neck -->
+          <path d="M415 345 L415 365 L435 365 L435 345Z"/>
+
+          <!-- Head, facing left -->
+          <path d="
+            M444 320
+            Q442 298 423 297
+            Q402 300 402 319
+            L403 330
+            Q397 337 403 343
+            Q408 348 410 352
+            Q427 359 439 346
+            Q446 338 444 320Z"/>
+
+          <!-- Long hair base -->
+          <path d="
+            M403 320
+            Q395 295 416 284
+            Q444 278 451 306
+            Q454 326 450 355
+            Q448 373 438 389
+            Q435 361 439 342
+            Q444 324 434 309
+            Q418 304 403 320Z"/>
+
+          <!-- Moving hair strands -->
+          <g class="woman-hair">
+            <path d="
+              M407 309
+              Q390 318 395 341
+              Q390 357 381 365
+              Q399 361 407 345
+              Q414 327 407 309Z"/>
+
+            <path d="
+              M415 302
+              Q405 327 410 347
+              Q409 361 400 375
+              Q418 362 421 342
+              Q422 320 415 302Z"/>
+
+            <path d="
+              M425 302
+              Q419 325 425 345
+              Q426 360 419 373
+              Q436 357 434 336
+              Q435 317 425 302Z"/>
+          </g>
+
+          <!-- Dress -->
+          <path d="
+            M409 363
+            Q425 355 441 364
+            Q451 371 454 394
+            L466 434
+            L391 434
+            L399 390
+            Q399 373 409 363Z"/>
+
+          <!-- Left leg -->
+          <path d="
+            M400 428
+            L425 428
+            L421 480
+            L418 488
+            L401 488
+            L397 480Z"/>
+
+          <!-- Right leg -->
+          <path d="
+            M427 428
+            L452 428
+            L458 478
+            L453 488
+            L436 488
+            L432 480Z"/>
+
+          <!-- Shoes -->
+          <path d="M400 480 Q410 483 420 480
+                   L427 491 Q426 495 398 495
+                   Q394 491 400 480Z"/>
+          <path d="M436 480 Q445 483 455 478
+                   L465 490 Q466 495 437 495
+                   Q432 491 436 480Z"/>
+
+          <!-- Arm reaching towards him -->
+          <path d="
+            M405 371
+            Q394 377 390 390
+            L378 400
+            Q375 407 381 411
+            Q387 414 392 408
+            L409 395
+            Q417 387 419 379Z"/>
+
+        </g>
+
+        <!-- Joined hands: man's left hand and woman's right hand -->
+        <g class="joined-hands" fill="#09070e">
+          <path d="
+            M377 402
+            Q383 396 389 401
+            Q395 396 400 402
+            Q403 409 395 414
+            L388 419
+            L380 413
+            Q373 408 377 402Z"/>
+        </g>
+
+      </g>
+
+      <!-- Small flowers around their feet -->
+      <g fill="#d78aaa" opacity=".9">
+        <circle cx="290" cy="480" r="4"/>
+        <circle cx="298" cy="475" r="4"/>
+        <circle cx="306" cy="480" r="4"/>
+        <circle cx="294" cy="485" r="4"/>
+
+        <circle cx="480" cy="480" r="4"/>
+        <circle cx="488" cy="475" r="4"/>
+        <circle cx="496" cy="480" r="4"/>
+        <circle cx="488" cy="485" r="4"/>
+      </g>
+
+    </svg>
+
+    <!-- Falling leaves are created by JavaScript -->
+    <div class="falling-leaves" id="fallingLeaves"></div>
+
+  </div>
+  <div class="ambient" aria-hidden="true">
+    <div id="star-field" class="star-field"></div>
+    <div class="tree-scene">
+      <svg class="decorative-tree" viewBox="0 0 260 620" aria-hidden="true">
+        <path class="tree-trunk" d="M190 620 C176 520 184 435 165 350 C151 285 166 205 145 130 C141 110 147 82 155 54" />
+        <path class="tree-branch" d="M170 410 C125 365 91 330 48 313 M164 340 C202 301 219 266 231 220 M151 254 C111 221 91 184 76 145 M151 174 C185 144 201 113 207 80 M174 470 C207 434 226 405 241 370" />
+        <path class="tree-branch fine" d="M48 313 L28 280 M48 313 L63 272 M231 220 L245 190 M231 220 L211 184 M76 145 L55 115 M76 145 L96 110 M207 80 L226 54 M207 80 L187 47 M241 370 L252 342" />
+        <g class="tree-canopy"><ellipse cx="155" cy="52" rx="25" ry="37"/><ellipse cx="207" cy="80" rx="30" ry="35"/><ellipse cx="76" cy="145" rx="34" ry="40"/><ellipse cx="231" cy="220" rx="32" ry="42"/><ellipse cx="48" cy="313" rx="35" ry="39"/><ellipse cx="241" cy="370" rx="25" ry="33"/><ellipse cx="190" cy="145" rx="28" ry="34"/></g>
+      </svg>
+    </div>
+    <div id="leaf-field" class="leaf-field"></div>
+  </div>
+  <main>
+    <section id="surprise" class="surprise hidden">
+      <header class="hero">
+        <div class="sparkle">✦</div>
+        <p class="eyebrow">A NEW YEAR, A LITTLE MORE LOVE</p>
+        <h1>My favourite<br><em>hello.</em></h1>
+        <p class="intro">If I could bottle up the happiest little moments, I think they would look a lot like us.</p>
+        <a class="scroll-cue" href="#memories">SCROLL TO FEEL THE LOVE <span>↓</span></a>
+      </header>
+
+      <section id="memories" class="section memories">
+        <p class="eyebrow">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our little <em>world.</em></h2>
+        <p class="section-copy">A few memories I never want to forget.</p>
+        <div id="photo-wall" class="photo-wall" aria-label="Our photographs"></div>
+        <p class="photo-hint">Move your finger or cursor over a photo ✨</p>
+      </section>
+
+      <section class="nickname-section section">
+        <p class="eyebrow">A NAME FOR EVERY LITTLE MOOD</p>
+        <div class="nickname-stage" aria-live="off">
+          <div class="love-line">I LOVE YOU MY</div>
+          <div class="nickname-window"><span id="nickname">Pookie</span></div>
+          <div class="tiny-heart">♥</div>
+        </div>
+      </section>
+
+      <section class="shayari-section section">
+
+        <div class="shayari-heading">
+          <span>♡ कुछ अल्फ़ाज़ तुम्हारे लिए ♡</span>
+          <h2>Just a Little Poetry...</h2>
+          <p>Because some feelings are too beautiful for ordinary words.</p>
+        </div>
+
+        <div class="shayari-card">
+          <div class="shayari-decoration">✧ ♡ ✧</div>
+
+          <h3>तुम्हारी आँखें...</h3>
+
+          <div class="shayari-lines">
+            <p>तुम्हारी आँखें जैसे शराबी जाम की आँखें,</p>
+            <p>हमारी आँखें तो फ़क़त तुम्हारे नाम की आँखें।</p>
+
+            <p>तुम्हें देखना भर ही काम है इनका,</p>
+            <p>तुम्हें ना देखें तो फिर किस काम की हैं ये आँखें।</p>
+
+          </div>
+
+          <div class="shayari-footer">♡ सिर्फ़ तुम्हारे लिए ♡</div>
+        </div>
+
+        <div class="shayari-card second-shayari">
+          <div class="shayari-decoration">✧ ♡ ✧</div>
+
+          <h3>तुम्हारी बक-बक...</h3>
+
+          <div class="shayari-lines">
+            <p>दरवाज़े को दस्तक ज़िंदा रखती है,</p>
+            <p>जैसे दिल को धड़कन ज़िंदा रखती है।</p>
+
+            <p>यूँ ख़ामोश बैठोगी तो मर जाऊँगा मैं,</p>
+            <p>मुझे तो तुम्हारी बक-बक ज़िंदा रखती है।</p>
+          </div>
+
+          <div class="shayari-footer">♡ मेरी प्यारी Pookie ♡</div>
+        </div>
+
+      </section>
+
+      <section class="letter-section section">
+        <div class="letter-card">
+          <div class="letter-top">♡ &nbsp; A NOTE FOR YOU &nbsp; ♡</div>
+          <h2>My love,</h2>
+          <div id="letter" class="letter-text"></div>
+          <div class="letter-sign">Always yours,<br><span>your Pookie's person ♡</span></div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-heart">♥</div>
+        <p>Here's to more smiles, more memories<br>and a beautiful 2027.</p>
+        <h2>Happy New Year, mi amor.</h2>
+        <span class="footer-small">Made with love, just for you.</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- BACKGROUND ROMANTIC MUSIC -->
+  <audio
+    id="bgMusic"
+    src="assets/song.mp3"
+    autoplay
+    loop
+    preload="auto"
+    playsinline>
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
